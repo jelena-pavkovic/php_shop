@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+    --primary-color: #dc3545;
+    --secondary-color: #f8f9fa;
+    --font-main: 'Bebas Neue', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+}
+
+.logo {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+h4 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.hero {
+    background-image: url(../images/composition-with-stationery-elements-grey.jpg);
+    height: 600px;
+    background-size: cover;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px -400px 250px -28px inset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero::after {
+    content: "";
+    height: 602px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(2px);
+}
+
+.hero h1 {
+    font-family: Arial;
+    color: white;
+    font-size: 150px;
+    font-weight: 600;
+    letter-spacing: 10px;
+    /*font-size: 80px;*/
+    z-index: 1;
+    position: relative;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.3rem;
+}
+
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 48px;
+        letter-spacing: 5px;
+    }
+}

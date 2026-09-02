@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+    --primary-color: #dc3545;
+    --secondary-color: #f8f9fa;
+    --font-main: 'Bebas Neue', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+}
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+h4 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+#navbar-scrollspy {
+    margin-top: 70px;
+    z-index: 1020;
+    background-color: #f8f9fa;
+}
+
+.sticky-top {
+    top: 90px;
+}
+
+.list-group-item.active {
+    color: var(--bs-list-group-active-color) !important;
+    background-color: var(--bs-secondary) !important;
+    border-color: var(--bs-secondary) !important;
+}

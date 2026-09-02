@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+    --primary-color: #dc3545;
+    --secondary-color: #f8f9fa;
+    --font-main: 'Bebas Neue', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+}
+
+.sticky-top {
+    top: 70px;
+}
+
+.logo {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+h4 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.shadow {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+}
+
+.list-group-item.active {
+    color: var(--bs-list-group-active-color) !important;
+    background-color: var(--bs-secondary) !important;
+    border-color: var(--bs-secondary) !important;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.3rem;
+}
