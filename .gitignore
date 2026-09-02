@@ -1,0 +1,20 @@
+# Osetljivi fajlovi sa pristupnim parametrima za bazu
+conn.php
+
+# Baza podataka i lokalni dumperi (ako sadrže osetljive/test podatke)
+*.sql
+*.sqlite
+
+# Sistemski i OS fajlovi (Ubuntu / macOS / Windows)
+.DS_Store
+Thumbs.db
+*~
+
+# Fajlovi razvojnih okruženja (VS Code, WebStorm, PhpStorm)
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Apache / Server logovi
+*.log
