@@ -46,7 +46,6 @@ Baza (`shop_2023201325`) sadrži tabele: `korisnici`, `kategorije`, `proizvodi`,
 
 `conn.php` je namerno u `.gitignore` — svako ko klonira projekat pravi svoj lokalni fajl sa svojim kredencijalima.
 
-```
 
 ## 📁 Struktura projekta
 
@@ -65,7 +64,7 @@ php*shop/
 ├── images/ # Slike sajta i proizvoda
 ├── conn.example.php # Šablon za konekciju na bazu
 └── shop_2023201325.sql # SQL dump baze
-
+```
 
 ## Autor
 
