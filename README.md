@@ -67,8 +67,10 @@ php*shop/
 └── shop_2023201325.sql # SQL dump baze
 
 ```
-
-## 📝 Autor
+## Autor
 
 Jelena Pavković
-```
+
+## Status
+
+Projekat je u razvoju / školski projekat.
