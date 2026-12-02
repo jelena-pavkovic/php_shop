@@ -65,11 +65,3 @@ php*shop/
 ├── conn.example.php # Šablon za konekciju na bazu
 └── shop_2023201325.sql # SQL dump baze
 ```
-
-## Autor
-
-Jelena Pavković
-
-## Status
-
-Projekat je u razvoju / školski projekat.
